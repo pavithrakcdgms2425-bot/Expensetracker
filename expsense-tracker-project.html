@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Expense Tracker</title>
+<meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+<meta charset = "UTF-8">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav><h2>Expense Tracker</h2>
+<div class = "profile">
+<span>PavithraK</span>
+<div class = "profile-icon">
+<i class = "fas fa-user"></i>
+</div>
+</div>
+</nav>
+
+<div class = "account">
+<h3>Account Overview</h3>
+<p>Income : $10000</p>
+<p>Expenses : $8000</p>
+<p>Balance : $2000</p>
+</div>
+
+<div class = "container">
+<div class = "expense-overview">
+<h3><strong>Expense Overview</strong></h3>
+<div class = "pie-chart">
+<div class = "pie"></div>
+<div class = "items-list">
+<div class = "items">
+<div class = "color-box" style = "background: #4CAF50 "></div>
+<span>Food</span>
+</div>
+<div class = "items">
+<div class = "color-box" style = "background: #2196F3 "></div>
+<span>Shopping</span>
+</div>
+<div class = "items">
+<div class = "color-box" style = "background: #FF9800 "></div>
+<span>Travel</span>
+</div>
+<div class = "items">
+<div class = "color-box" style = "background: #9E9E9E "></div>
+<span>Others</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class = "transactions">
+<h3 style = "text-align:center" ><strong>Transactions history</strong></h3>
+<div class = "cards">
+<div class = "card" style = "margin-bottom: 20px">
+<div class = "left">
+<i class = "fas fa-utensils"></i>
+<div>
+<strong>Food</strong><br>
+<small>At Vani hotel</small></div>
+</div>
+<div>
+<strong style = "color:red" >-2000$</strong><br>
+<small>14th April 2026</small>
+</div>
+</div>
+
+<div class = "card" style = "margin-bottom: 20px">
+<div class = "left">
+<i class = "fas fa-shopping-bag"></i>
+<div>
+<strong>Shopping</strong><br>
+<small>VR Mall</small></div>
+</div>
+<div>
+<strong style = "color:red" >-3500$</strong><br>
+<small>16th April 2026</small>
+</div>
+</div>
+
+<div class = "card" style = "margin-bottom: 20px">
+<div class = "left">
+<i class = "fas fa-bus"></i>
+<div>
+<strong>Travel</strong><br>
+<small>Going to home</small></div>
+</div>
+<div>
+<strong style = "color:red" >-2000$</strong><br>
+<small>14th April 2026</small>
+</div>
+</div>
+
+<div class = "card">
+<div>
+<strong>Others</strong>
+</div>
+<div>
+<strong style = "color:red" >-500$</strong>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class = "add-expense">
+<h3><strong>Add Expense</strong></h3>
+<select>
+<option>Select Category</option>
+<option>Food</option>
+<option>Shopping</option>
+<option>Travel</option>
+<option>Others</option>
+</select>
+<input type = "number" placeholder = "Amount">
+<input type = "text" placeholder = "Description">
+<button>Add Expense</button>
+</div>
+
+</body>
+</html>
